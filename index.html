@@ -15,28 +15,45 @@
 </head>
 
 <body>
-    <header class="header full-bleed">
+    <!-- <header class="header full-bleed">
         <div class="header-content">
+            
             <h1>Ariane Vartanian</h1>
+              <div class="header-image">
+                <img src="/assets/me-indigo.png" alt="me and my dog">
+            </div>
              <nav class="nav-links">
-                <a href="#projects">projects</a>
+                <a href="mailto:ariane.vartanian@gmail.com">email</a>
+                <a href="http://github.com/var-iane" target="_blank">github</a>
+                <a href="https://www.linkedin.com/in/arianevartanian/" target="_blank">LinkedIn</a>
+                a href="#projects">projects</a>
                 <a href="#graphics">graphics</a>
                 <a href="#writing">writing</a>
-                <!-- <a href="#about">about</a> -->
-            </nav>
-        </div>  
-    </header>
+                <a href="#about">about</a>
+            </nav>  
+        </div>
+        
+    </header> -->
 
     <main>
-        <section id="hero" class="full-bleed">
-            <div class="hero-image">
-                <img src="/assets/me-transparent.png" alt="me and my dog">
+        <div id="hero">
+            <div class="hero-content">
+                <h1>Ariane Vartanian</h1>
+                <div class="">
+                    <img src="/assets/me-indigo.png" alt="me and my dog">
+                </div>
             </div>
-            <p class="hero-text">
-                I investigate and explain complex systems with a scientist’s rigor, an editor’s narrative instinct, and a visual thinker’s craft.
-                <br><br>
-                Check out my <a href="http://github.com/var-iane" target="_blank">github</a> or <a href="https://www.linkedin.com/in/arianevartanian/" target="_blank">LinkedIn</a>, and feel free to <a href="mailto:ariane.vartanian@gmail.com">email</a>!
-            </p>
+            
+        </div>
+
+        <section id="intro">
+            <div class="intro-text">
+                I use graphics and code to explain things at all scales.<br><br>
+                
+                Before pivoting to visual journalism, I was an editor at Nature journals for ten years, where I handled science research and commentary. I have a background in chemistry and film, and equal soft spots for a well-designed molecule and a well-timed reveal.<br><br>
+                
+                Feel free to <a href="mailto:ariane.vartanian@gmail.com">email</a>, or check out my <a href="http://github.com/var-iane" target="_blank">github</a> or <a href="https://www.linkedin.com/in/arianevartanian/" target="_blank">LinkedIn</a>.
+            </div>
         </section>
 
         <!-- PROJECTS -->
@@ -47,20 +64,20 @@
 
                 <a href="https://var-iane.github.io/plats" target="_blank" class="project-card">
                     <img src="assets/plats.png" srcset="assets/plats.png 1x, assets/plats.png 2x" alt="Phantom Plats screenshot">
-                    <!-- <video autoplay loop muted playsinline poster="/assets/plats-thumb.png">
+                    <!-- <video autoplay loop muted playsinline poster="/assets/plats.png">
                     <source src="/assets/phantom-plats-video-fast.mp4" type="video/mp4" />
                     </video> -->
                     <div class="project-card-text">
                         <h3>Phantom plats</h3>
-                        <p>A bit of visual forensics: Why are there fake roads in the desert?</p>
+                        <p>A bit of visual forensics: Peeling back the layers of a land speculation scheme</p>
                         <div class="tools">
                             <span class="tool">Python</span>
                             <span class="tool">GeoPandas</span>
                             <span class="tool">Overture Maps</span>
                             <span class="tool">DBSCAN clustering</span>
                             <span class="tool">QGIS</span>
-                            <span class="tool">GSAP</span>
                             <span class="tool">Illustrator</span>
+                            <span class="tool">GSAP</span>
                             <span class="tool">Svelte</span>
                         </div>
                     </div>
@@ -70,7 +87,7 @@
                     <img src="assets/railtowns.png" alt="Railtowns screenshot">
                     <div class="project-card-text">
                         <h3>Railtowns</h3>
-                        <p>When railroad companies aggressively settled the American West, they left some telltale patterns.</p>
+                        <p>When railroad companies aggressively settled the American West, they left some telltale patterns</p>
                         <div class="tools">
                             <span class="tool">Python</span>
                             <span class="tool">QGIS</span>
@@ -84,8 +101,8 @@
                 <a href="https://var-iane.github.io/bart-stations" target="_blank" class="project-card">
                     <img src="assets/stations.png" alt="BART transit story screenshot">
                     <div class="project-card-text">
-                        <h3>Stations at risk</h3>
-                        <p>Who loses transit access if a California bill fails?</p>
+                        <h3>Riders at risk</h3>
+                        <p>Who loses transit access if a California regional bill fails?</p>
                         <div class="tools">
                             <span class="tool">Python</span>
                             <span class="tool">QGIS</span>
@@ -95,23 +112,12 @@
                         </div>
                     </div>
                 </a>
-                
-                <a href="https://var-iane.github.io/march-madness-tools/bracket-viewer.html" target="_blank" class="project-card">
-                    <img src="assets/bracketviewer.png" alt="BracketViewer screenshot">
-                    <div class="project-card-text">
-                        <h3>BracketSpy</h3>
-                        <p>A March Madness dashboard. Feed in a csv of your pool's picks and rules, and watch your chances change in real time.</p>
-                        <div class="tools">
-                            <span class="tool">JavaScript</span>
-                        </div>
-                    </div>
-                </a>
 
                 <a href="http://var-iane.github.io/hybrid-fruits" target="_blank" class="project-card">
                     <div class="project-card-text">
                         <img src="assets/pluot-patents.png" alt="Fruit Empire screenshot">
                         <h3>Fruit engineering</h3>
-                        <p>The colors and flavors of the obsessive world of hybrid fruit breeding.</p>
+                        <p>The colors and flavors of the obsessive world of hybrid fruit breeding</p>
                         <div class="tools">
                             <span class="tool">Python</span>
                             <span class="tool">Illustrator</span>
@@ -120,6 +126,17 @@
                     </div>
                 </a>
                 
+                <a href="https://var-iane.github.io/march-madness-tools/bracket-viewer.html" target="_blank" class="project-card">
+                    <img src="assets/bracketviewer.png" alt="BracketViewer screenshot">
+                    <div class="project-card-text">
+                        <h3>BracketSpy</h3>
+                        <p>A March Madness dashboard. Feed in a csv of your pool's picks and rules, and watch your chances change in real time</p>
+                        <div class="tools">
+                            <span class="tool">JavaScript</span>
+                        </div>
+                    </div>
+                </a>
+
 
             </div>
         </section>
@@ -188,7 +205,7 @@
 
         <section id="writing" class="full-bleed">
             <h2>writing</h2>
-            <p>I've written on <a href="https://rdcu.be/e0jBz" target="_blank">why big cities like New York struggle to recycle</a>, <a href="https://rdcu.be/eJILa" target="_blank">our waste problem</a>, <a href="https://rdcu.be/d5rwB" target="_blank">decarbonization technologies</a>, <a href="https://rdcu.be/eIW2w" target="_blank">the plastics crisis</a>, and <a href="https://rdcu.be/d5rwD" target="_blank">mental health in academia</a>. 
+            <p>I've written a feature on <a href="https://rdcu.be/e0jBz" target="_blank">why big cities like New York struggle to recycle</a>, and editorials on <a href="https://rdcu.be/eJILa" target="_blank">our waste problem</a>, <a href="https://rdcu.be/d5rwB" target="_blank">decarbonization technologies</a>, <a href="https://rdcu.be/eIW2w" target="_blank">the plastics crisis</a>, and <a href="https://rdcu.be/d5rwD" target="_blank">mental health in academia</a>. 
                 
             <br><br>I've highlighted research spanning <a href="https://rdcu.be/eQZLD"target="_blank">protein design</a>, <a href="https://rdcu.be/eQZRH" target="_blank">embryo biomechanics</a>, and <a href="https://rdcu.be/eQZQa" target="_blank">molecular polyhedra</a>. 
             
@@ -204,9 +221,9 @@
 
     </main>
 
-    <footer class="footer full-bleed">
+    <!-- <footer class="footer">
         <p>Thanks for visiting!</p>
-    </footer>
+    </footer> -->
 
     <script data-goatcounter="https://ariane.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
