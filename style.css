@@ -130,17 +130,19 @@ h6 {
 
 html {
   scroll-behavior: smooth;
+  
 }
 
 body {
   font-family: "Uncut Sans", "Host Grotesk", "Authentic Sans", "Helvetica", sans-serif;
   font-weight: 400;
-  /* background-color: var(--indigo); */
+  background-color: var(--indigo);
 }
 
 main {
-  background-color: var(--indigo);
   padding: 1rem;
+  max-width: 1320px;
+  margin-inline: auto;
 }
 
 section {
